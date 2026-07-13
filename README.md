@@ -1,5 +1,5 @@
 # Portfolio_Dhaka
-# <div align="center">⚡ Ankit Dhaka — Backend Engineer | AI Builder | Competitive Programmer</div>
+# <div align="center">⚡ Ankit Dhaka — Software Engineer | AI Builder | Competitive Programmer</div>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&center=true&vCenter=true&width=800&lines=Backend+Engineer+%7C+Spring+Boot+Developer;Building+Scalable+Microservices;AI+%2B+RAG+Applications;Codeforces+Expert+%7C+CodeChef+4%E2%98%85+%7C+LeetCode+Knight" />
@@ -96,7 +96,7 @@ public class AnkitDhaka {
 * Auto-assignment engine for mechanics
 * Geolocation search using Haversine Distance
 * End-to-end booking lifecycle management
-
+🔗 Live: https://roadsidegarage.onrender.com
 🔗 Repository: https://github.com/dhakas9360/Roadsidegarage
 
 ---
@@ -194,7 +194,7 @@ public class AnkitDhaka {
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/ankit-dhaka-b0519a271/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
