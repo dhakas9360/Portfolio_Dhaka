@@ -5,10 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ankit Dhaka — Software Engineer</title>
 <meta name="description" content="Ankit Dhaka — Backend Software Engineer specializing in Spring Boot microservices, distributed systems, and AI/RAG applications. B.Tech ECE, IIIT Allahabad.">
-<link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ankit Dhaka — Software Engineer">
+<meta property="og:description" content="Backend-focused Software Engineer building Spring Boot microservices and AI/RAG applications. 600+ problems solved, Codeforces Expert, B.Tech ECE @ IIIT Allahabad.">
+<meta property="og:image" content="assets/og-image.svg">
+<meta property="og:url" content="https://portfolio-dhaka.vercel.app">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ankit Dhaka — Software Engineer">
+<meta name="twitter:description" content="Backend-focused Software Engineer building Spring Boot microservices and AI/RAG applications.">
+<meta name="twitter:image" content="assets/og-image.svg">
+
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -42,6 +53,7 @@
   <!-- Hero -->
   <section class="hero" id="home">
     <div class="section-inner hero-inner">
+      <div class="reveal hero-avatar" aria-hidden="true">AD</div>
       <p class="reveal eyebrow">Hi, I&rsquo;m</p>
       <h1 class="reveal hero-name">Ankit Dhaka</h1>
       <h2 class="reveal hero-role">
@@ -187,6 +199,9 @@
       <div class="projects-grid">
 
         <article class="reveal project-card">
+          <div class="project-preview preview-ai">
+            <svg viewBox="0 0 24 24" width="34" height="34"><path fill="currentColor" d="M12 2 4 6v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6l-8-4Zm0 2.2 6 3v4.3c0 3.8-2.5 6.9-6 7.9-3.5-1-6-4.1-6-7.9V7.2l6-3ZM11 8v3H8v2h3v3h2v-3h3v-2h-3V8h-2Z"/></svg>
+          </div>
           <div class="project-top">
             <h3>AutoAdvisor AI</h3>
             <div class="project-links">
@@ -211,6 +226,9 @@
         </article>
 
         <article class="reveal project-card">
+          <div class="project-preview preview-garage">
+            <svg viewBox="0 0 24 24" width="34" height="34"><path fill="currentColor" d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99ZM6.5 16C5.67 16 5 15.33 5 14.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16Zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5ZM5 11l1.5-4.5h11L19 11H5Z"/></svg>
+          </div>
           <div class="project-top">
             <h3>RoadsideGarage</h3>
             <div class="project-links">
@@ -238,6 +256,9 @@
         </article>
 
         <article class="reveal project-card">
+          <div class="project-preview preview-parking">
+            <svg viewBox="0 0 24 24" width="34" height="34"><path fill="currentColor" d="M13 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-5h4c3.31 0 6-2.69 6-6s-2.69-6-6-6Zm0 8H9V7h4c1.1 0 2 .9 2 2s-.9 2-2 2Z"/></svg>
+          </div>
           <div class="project-top">
             <h3>Easy-Parking</h3>
             <div class="project-links">
@@ -275,18 +296,18 @@
       <h2 class="reveal section-title">Competitive programming &amp; education.</h2>
 
       <div class="stats-grid">
-        <div class="reveal stat-card">
+        <a href="https://leetcode.com" target="_blank" rel="noopener" class="reveal stat-card">
           <span class="stat-value">1901</span>
           <span class="stat-label">LeetCode Knight</span>
-        </div>
-        <div class="reveal stat-card">
+        </a>
+        <a href="https://www.codechef.com" target="_blank" rel="noopener" class="reveal stat-card">
           <span class="stat-value">1837</span>
           <span class="stat-label">CodeChef 4★</span>
-        </div>
-        <div class="reveal stat-card">
+        </a>
+        <a href="https://codeforces.com" target="_blank" rel="noopener" class="reveal stat-card">
           <span class="stat-value">1663</span>
           <span class="stat-label">Codeforces Expert</span>
-        </div>
+        </a>
         <div class="reveal stat-card">
           <span class="stat-value">600+</span>
           <span class="stat-label">Problems Solved</span>
@@ -354,5 +375,6 @@
 </footer>
 
 <script src="js/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

@@ -1,0 +1,51 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08090c"/>
+      <stop offset="100%" stop-color="#0d0f14"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7c7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c8cf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="text-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#7c8cf8"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6ee7c7"/>
+      <stop offset="100%" stop-color="#7c8cf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="960" cy="80" r="360" fill="url(#glow)"/>
+
+  <g opacity="0.06" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="150" y1="0" x2="150" y2="630"/>
+    <line x1="300" y1="0" x2="300" y2="630"/>
+    <line x1="450" y1="0" x2="450" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="750" y1="0" x2="750" y2="630"/>
+    <line x1="900" y1="0" x2="900" y2="630"/>
+    <line x1="1050" y1="0" x2="1050" y2="630"/>
+  </g>
+
+  <rect x="90" y="120" width="112" height="112" rx="28" fill="none" stroke="url(#accent-grad)" stroke-width="2.5"/>
+  <text x="146" y="200" font-family="Space Grotesk, sans-serif" font-size="46" font-weight="700" fill="url(#accent-grad)" text-anchor="middle">AD</text>
+
+  <text x="90" y="330" font-family="Space Grotesk, sans-serif" font-size="72" font-weight="700" fill="url(#text-grad)">Ankit Dhaka</text>
+  <text x="90" y="378" font-family="JetBrains Mono, monospace" font-size="27" fill="#6ee7c7">Software Engineer · Backend &amp; AI Systems</text>
+
+  <text x="90" y="440" font-family="Inter, sans-serif" font-size="22" fill="#8a8f9c">Spring Boot microservices · RAG &amp; LLM applications</text>
+  <text x="90" y="472" font-family="Inter, sans-serif" font-size="22" fill="#8a8f9c">600+ problems solved · Codeforces Expert · IIIT Allahabad</text>
+
+  <g font-family="JetBrains Mono, monospace" font-size="19" fill="#565b68">
+    <text x="90" y="560">github.com/dhakas9360</text>
+  </g>
+</svg>
