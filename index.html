@@ -14,7 +14,7 @@
 <meta property="og:title" content="Ankit Dhaka — Software Engineer">
 <meta property="og:description" content="Backend-focused Software Engineer building Spring Boot microservices and AI/RAG applications. 600+ problems solved, Codeforces Expert, B.Tech ECE @ IIIT Allahabad.">
 <meta property="og:image" content="assets/og-image.svg">
-<meta property="og:url" content="https://portfolio-dhaka.vercel.app">
+<meta property="og:url" content="https://portfolio-dhaka.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ankit Dhaka — Software Engineer">
 <meta name="twitter:description" content="Backend-focused Software Engineer building Spring Boot microservices and AI/RAG applications.">
@@ -26,6 +26,7 @@
 
 <div class="bg-grid"></div>
 <div class="bg-glow"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 
 <!-- Nav -->
 <header class="nav" id="nav">
@@ -40,6 +41,11 @@
       <a href="#contact" class="nav-link">Contact</a>
     </nav>
     <div class="nav-actions">
+      <button class="cmdk-trigger" id="cmdkTrigger" aria-label="Open command palette" type="button">
+        <svg viewBox="0 0 24 24" width="15" height="15"><path fill="currentColor" d="M9.5 3a6.5 6.5 0 0 1 5.02 10.63l5.4 5.4-1.42 1.42-5.4-5.4A6.5 6.5 0 1 1 9.5 3Zm0 2a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z"/></svg>
+        <span>Quick jump</span>
+        <kbd>Ctrl K</kbd>
+      </button>
       <a href="assets/Ankit_Dhaka_Resume.pdf" class="btn btn-ghost" download>Resume</a>
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -47,6 +53,19 @@
     </div>
   </div>
 </header>
+
+<!-- Command palette -->
+<div class="cmdk-overlay" id="cmdkOverlay" hidden>
+  <div class="cmdk-backdrop" id="cmdkBackdrop"></div>
+  <div class="cmdk-panel" role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="cmdk-input-wrap">
+      <svg viewBox="0 0 24 24" width="17" height="17"><path fill="currentColor" d="M9.5 3a6.5 6.5 0 0 1 5.02 10.63l5.4 5.4-1.42 1.42-5.4-5.4A6.5 6.5 0 1 1 9.5 3Zm0 2a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z"/></svg>
+      <input type="text" id="cmdkInput" placeholder="Jump to a section, project, or link&hellip;" autocomplete="off" spellcheck="false">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="cmdk-list" id="cmdkList"></ul>
+  </div>
+</div>
 
 <main>
 
@@ -297,19 +316,19 @@
 
       <div class="stats-grid">
         <a href="https://leetcode.com" target="_blank" rel="noopener" class="reveal stat-card">
-          <span class="stat-value">1901</span>
+          <span class="stat-value" data-count="1901">0</span>
           <span class="stat-label">LeetCode Knight</span>
         </a>
         <a href="https://www.codechef.com" target="_blank" rel="noopener" class="reveal stat-card">
-          <span class="stat-value">1837</span>
+          <span class="stat-value" data-count="1837">0</span>
           <span class="stat-label">CodeChef 4★</span>
         </a>
         <a href="https://codeforces.com" target="_blank" rel="noopener" class="reveal stat-card">
-          <span class="stat-value">1663</span>
+          <span class="stat-value" data-count="1663">0</span>
           <span class="stat-label">Codeforces Expert</span>
         </a>
         <div class="reveal stat-card">
-          <span class="stat-value">600+</span>
+          <span class="stat-value" data-count="600" data-suffix="+">0</span>
           <span class="stat-label">Problems Solved</span>
         </div>
       </div>
@@ -330,6 +349,16 @@
           </div>
           <p>Class XII, CBSE Board</p>
           <span class="edu-score">98.8%</span>
+        </div>
+      </div>
+
+      <div class="reveal github-graph">
+        <div class="github-graph-head">
+          <span class="fact-label">Github Activity</span>
+          <a href="https://github.com/dhakas9360" target="_blank" rel="noopener">@dhakas9360 &rarr;</a>
+        </div>
+        <div class="github-graph-scroll">
+          <img src="https://ghchart.rshah.org/6ee7c7/dhakas9360" alt="Ankit Dhaka's GitHub contribution graph" loading="lazy" width="723" height="112">
         </div>
       </div>
     </div>
