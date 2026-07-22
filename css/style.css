@@ -618,7 +618,7 @@ img { max-width: 100%; display: block; }
 /* ---------- Projects ---------- */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 24px;
   perspective: 1200px;
 }
@@ -660,6 +660,7 @@ img { max-width: 100%; display: block; }
 }
 .preview-ai { background-image: linear-gradient(120deg, #1d3b34, #16213e, #1d3b34); }
 .preview-garage { background-image: linear-gradient(120deg, #3b2a1d, #21243e, #3b2a1d); }
+.preview-garageai { background-image: linear-gradient(120deg, #15343d, #1f2240, #15343d); }
 .preview-parking { background-image: linear-gradient(120deg, #1d2b3b, #2e1d3e, #1d2b3b); }
 
 .project-top {
