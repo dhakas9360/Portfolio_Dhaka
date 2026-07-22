@@ -383,40 +383,34 @@ img { max-width: 100%; display: block; }
   padding-top: 80px;
 }
 
-.hero-inner { max-width: 760px; }
-
-.hero-avatar {
-  width: 84px;
-  height: 84px;
-  border-radius: 24px;
-  border: 1.5px solid var(--border);
-  display: flex;
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(260px, 320px) minmax(0, 1fr);
+  gap: 56px;
   align-items: center;
-  justify-content: center;
-  font-family: var(--font-head);
-  font-size: 1.7rem;
-  font-weight: 700;
-  background: linear-gradient(150deg, rgba(110,231,199,0.1), rgba(124,140,248,0.08));
-  background-clip: padding-box;
-  position: relative;
-  margin-bottom: 28px;
 }
-.hero-avatar::before {
-  content: "";
-  position: absolute;
-  inset: -1.5px;
-  border-radius: 24px;
-  padding: 1.5px;
-  background: var(--gradient);
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  opacity: 0.6;
+
+.hero-photo {
+  width: 100%;
+  max-width: 320px;
+  justify-self: start;
+  border-radius: 30px;
+  padding: 8px;
+  background: linear-gradient(160deg, rgba(110,231,199,0.28), rgba(124,140,248,0.18));
+  border: 1px solid rgba(124,140,248,0.28);
+  box-shadow: 0 24px 70px rgba(0,0,0,0.35);
 }
-.hero-avatar {
-  background-image: linear-gradient(150deg, rgba(110,231,199,0.12), rgba(124,140,248,0.08));
-  color: var(--accent);
+.hero-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 22px;
+  display: block;
+  background: var(--surface);
 }
+
+.hero-copy { max-width: 760px; }
 
 .eyebrow {
   font-family: var(--font-mono);
@@ -843,6 +837,14 @@ img { max-width: 100%; display: block; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .edu-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    justify-items: start;
+  }
+  .hero-photo {
+    max-width: 280px;
+  }
 }
 
 @media (max-width: 760px) {
@@ -868,9 +870,11 @@ img { max-width: 100%; display: block; }
   .cmdk-trigger span, .cmdk-trigger kbd { display: none; }
   .cmdk-trigger { padding: 8px; }
   .section { padding: 80px 0; }
+  .hero { padding-top: 100px; }
 }
 
 @media (max-width: 480px) {
   .stats-grid { grid-template-columns: 1fr 1fr; }
   .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-photo { max-width: 240px; }
 }
