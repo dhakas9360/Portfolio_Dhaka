@@ -1,34 +1,6 @@
 // Respect reduced-motion preference
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Animated stat counters
-const countEls = document.querySelectorAll('[data-count]');
-const countObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    const el = entry.target;
-    const target = parseInt(el.getAttribute('data-count'), 10);
-    const suffix = el.getAttribute('data-suffix') || '';
-    countObserver.unobserve(el);
-
-    if (prefersReducedMotion) {
-      el.textContent = target + suffix;
-      return;
-    }
-
-    const duration = 1400;
-    const start = performance.now();
-    function tick(now) {
-      const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      el.textContent = Math.round(eased * target) + suffix;
-      if (progress < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  });
-}, { threshold: 0.4 });
-countEls.forEach(el => countObserver.observe(el));
-
 // Command palette
 const cmdkOverlay = document.getElementById('cmdkOverlay');
 const cmdkBackdrop = document.getElementById('cmdkBackdrop');

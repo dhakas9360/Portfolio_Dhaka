@@ -1,0 +1,30 @@
+.stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.stat-card { --tone: var(--accent); padding: 30px 16px 26px; text-align: center; background: var(--surface); border: 2px solid var(--tone); border-radius: var(--radius); transition: box-shadow 0.25s; }
+.stat-card:nth-child(2) { --tone: var(--accent-2); }
+.stat-card:nth-child(3) { --tone: var(--accent-3); }
+.stat-card:nth-child(4) { --tone: var(--green); }
+a.stat-card:hover { box-shadow: 0 0 30px color-mix(in srgb, var(--tone) 50%, transparent); }
+.stat-value { display: block; font-family: var(--font-head); font-size: clamp(2.3rem, 5vw, 3.3rem); font-weight: 700; line-height: 1.1; color: var(--tone); font-variant-numeric: tabular-nums; }
+.stat-label { display: block; margin-top: 6px; }
+
+.edu-list { margin-top: 56px; }
+.edu-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 24px; padding: 18px 0; border-top: 1px solid var(--border); }
+.edu-list li:last-child { border-bottom: 1px solid var(--border); }
+.edu-list h3 { font-size: 1.08rem; font-weight: 600; }
+.edu-list p, .edu-list .when { color: var(--text-muted); }
+.edu-list .score { color: var(--green); font-weight: 600; }
+.edu-list .score, .edu-list .when { text-align: right; }
+
+.snake { margin-top: 56px; }
+.snake-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-bottom: 18px; }
+.snake-head h3 { font-size: 1.08rem; font-weight: 600; }
+.snake-head a { color: var(--accent); font-weight: 600; }
+.snake-head a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.snake-scroll { overflow-x: auto; }
+.snake-scroll img { min-width: 640px; width: 100%; height: auto; }
+
+@media (max-width: 800px) { .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .edu-list li { grid-template-columns: minmax(0, 1fr); }
+  .edu-list .score, .edu-list .when { text-align: left; }
+}
