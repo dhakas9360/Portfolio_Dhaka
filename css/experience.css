@@ -15,8 +15,22 @@
 .results b { display: block; font-size: 1.08rem; font-weight: 600; margin-bottom: 4px; }
 .results p { color: var(--text-muted); }
 
+.work { margin-top: 64px; }
+.work > h3 { font-family: var(--font-head); font-size: 1.6rem; line-height: 1.2; }
+.work p { color: var(--text-muted); }
+.work > p { margin-top: 8px; }
+.work ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; margin-top: 30px; }
+.work li { padding-top: 16px; border-top: 2px solid var(--accent); }
+.work li:nth-child(3n + 2) { border-color: var(--accent-2); }
+.work li:nth-child(3n) { border-color: var(--accent-3); }
+.work h4 { font-size: 1.08rem; font-weight: 600; margin-bottom: 6px; }
+
 @media (max-width: 800px) {
   .job { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .job-info { position: static; }
+  .work ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 560px) { .results > li { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
+@media (max-width: 560px) {
+  .results > li { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .work ul { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
