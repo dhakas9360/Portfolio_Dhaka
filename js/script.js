@@ -152,35 +152,3 @@ cmdkList.addEventListener('click', (e) => {
   const cmd = cmdkFiltered[parseInt(item.getAttribute('data-index'), 10)];
   if (cmd) { closeCmdk(); cmd.action(); }
 });
-
-// Hero role typing effect
-const roles = [
-  'Software Engineer',
-  'Backend Developer',
-  'AI / RAG Builder',
-  'Competitive Programmer',
-];
-const roleTextEl = document.getElementById('roleText');
-let roleIndex = 0, charIndex = 0, deleting = false;
-
-function typeLoop() {
-  const current = roles[roleIndex];
-  if (!deleting) {
-    charIndex++;
-    roleTextEl.textContent = current.slice(0, charIndex);
-    if (charIndex === current.length) {
-      deleting = true;
-      setTimeout(typeLoop, 1400);
-      return;
-    }
-  } else {
-    charIndex--;
-    roleTextEl.textContent = current.slice(0, charIndex);
-    if (charIndex === 0) {
-      deleting = false;
-      roleIndex = (roleIndex + 1) % roles.length;
-    }
-  }
-  setTimeout(typeLoop, deleting ? 40 : 75);
-}
-typeLoop();
