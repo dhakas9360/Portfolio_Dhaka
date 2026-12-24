@@ -29,21 +29,6 @@ const countObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.4 });
 countEls.forEach(el => countObserver.observe(el));
 
-// 3D tilt on project cards
-if (!prefersReducedMotion && window.matchMedia('(hover: hover)').matches) {
-  document.querySelectorAll('.project-card').forEach(card => {
-    card.addEventListener('mousemove', (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
-      card.style.transform = `perspective(1200px) rotateX(${(-y * 8).toFixed(2)}deg) rotateY(${(x * 10).toFixed(2)}deg) translateY(-4px)`;
-    });
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = '';
-    });
-  });
-}
-
 // Command palette
 const cmdkOverlay = document.getElementById('cmdkOverlay');
 const cmdkBackdrop = document.getElementById('cmdkBackdrop');
