@@ -1,53 +1,3 @@
-// Footer year
-document.getElementById('year').textContent = new Date().getFullYear();
-
-// Nav scroll state
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 20);
-}, { passive: true });
-
-// Mobile menu toggle
-const menuToggle = document.getElementById('menuToggle');
-const navLinks = document.getElementById('navLinks');
-menuToggle.addEventListener('click', () => {
-  menuToggle.classList.toggle('open');
-  navLinks.classList.toggle('open');
-});
-navLinks.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    menuToggle.classList.remove('open');
-    navLinks.classList.remove('open');
-  });
-});
-
-// Active nav link on scroll
-const sections = document.querySelectorAll('main section[id], .hero[id]');
-const navAnchors = document.querySelectorAll('.nav-link');
-const sectionObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const id = entry.target.getAttribute('id');
-      navAnchors.forEach(a => {
-        a.classList.toggle('active', a.getAttribute('href') === `#${id}`);
-      });
-    }
-  });
-}, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
-sections.forEach(s => sectionObserver.observe(s));
-
-// Reveal on scroll
-const revealEls = document.querySelectorAll('.reveal');
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry, i) => {
-    if (entry.isIntersecting) {
-      setTimeout(() => entry.target.classList.add('visible'), i % 6 * 60);
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-revealEls.forEach(el => revealObserver.observe(el));
-
 // Respect reduced-motion preference
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -78,16 +28,6 @@ const countObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.4 });
 countEls.forEach(el => countObserver.observe(el));
-
-// Ambient cursor glow
-const cursorGlow = document.getElementById('cursorGlow');
-if (cursorGlow && !prefersReducedMotion && window.matchMedia('(hover: hover)').matches) {
-  window.addEventListener('mousemove', (e) => {
-    cursorGlow.style.transform = `translate(${e.clientX}px, ${e.clientY}px) translate(-50%, -50%)`;
-    cursorGlow.classList.add('active');
-  }, { passive: true });
-  document.addEventListener('mouseleave', () => cursorGlow.classList.remove('active'));
-}
 
 // 3D tilt on project cards
 if (!prefersReducedMotion && window.matchMedia('(hover: hover)').matches) {
