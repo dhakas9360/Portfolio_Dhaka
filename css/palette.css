@@ -1,0 +1,18 @@
+.cmdk-trigger { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; background: none; border: 1.5px solid var(--border); border-radius: 12px; color: var(--text-muted); font-size: 0.86rem; cursor: pointer; transition: border-color 0.2s, color 0.2s; }
+.cmdk-trigger:hover { border-color: var(--accent); color: var(--text); }
+.cmdk-trigger kbd, .cmdk-search kbd { font-family: var(--font-mono); font-size: 0.72rem; padding: 2px 6px; border: 1px solid var(--border); border-radius: 5px; }
+
+.cmdk { width: min(580px, calc(100vw - 32px)); max-height: min(66vh, 540px); margin: 14vh auto auto; background: var(--surface); color: var(--text); border: 1.5px solid var(--accent-2); border-radius: var(--radius); box-shadow: 0 0 60px rgba(187, 154, 247, 0.3); overflow: hidden; }
+.cmdk[open] { display: flex; flex-direction: column; animation: cmdk-in 0.16s ease-out; }
+.cmdk::backdrop { background: rgba(8, 8, 14, 0.78); }
+@keyframes cmdk-in { from { opacity: 0; transform: translateY(-8px); } }
+.cmdk-search { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--border); color: var(--text-muted); }
+.cmdk-search input { flex: 1; min-width: 0; background: none; border: 0; outline: 0; color: var(--text); font-size: 1rem; }
+.cmdk-search input::placeholder { color: var(--text-dim); }
+.cmdk-list { overflow-y: auto; padding: 8px; }
+.cmdk-list li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 14px; border-radius: 10px; cursor: pointer; }
+.cmdk-list li[aria-selected="true"] { background: #2c2f55; color: var(--accent); }
+.cmdk-list span { color: var(--text-muted); font-size: 0.86rem; }
+.cmdk-empty { padding: 26px 18px; text-align: center; color: var(--text-muted); }
+
+@media (max-width: 1120px) { .cmdk-trigger span, .cmdk-trigger kbd { display: none; } .cmdk-trigger { padding: 11px; } }

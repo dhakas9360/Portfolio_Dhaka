@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="css/about.css">
 <link rel="stylesheet" href="css/achievements.css">
 <link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/palette.css">
 </head>
 <body>
 <a class="skip-link" href="#home">Skip to content</a>
@@ -55,17 +56,14 @@
   </div>
 </header>
 
-<div class="cmdk-overlay" id="cmdkOverlay" hidden>
-  <div class="cmdk-backdrop" id="cmdkBackdrop"></div>
-  <div class="cmdk-panel" role="dialog" aria-modal="true" aria-label="Command palette">
-    <div class="cmdk-input-wrap">
-      <svg viewBox="0 0 24 24" width="17" height="17"><path fill="currentColor" d="M9.5 3a6.5 6.5 0 0 1 5.02 10.63l5.4 5.4-1.42 1.42-5.4-5.4A6.5 6.5 0 1 1 9.5 3Zm0 2a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z"/></svg>
-      <input type="text" id="cmdkInput" placeholder="Jump to a section, project, or link&hellip;" autocomplete="off" spellcheck="false">
-      <kbd>Esc</kbd>
-    </div>
-    <ul class="cmdk-list" id="cmdkList"></ul>
+<dialog class="cmdk" id="cmdk" aria-label="Quick jump">
+  <div class="cmdk-search">
+    <input type="text" id="cmdkInput" role="combobox" aria-label="Search sections, projects and links" aria-expanded="true" aria-controls="cmdkList" placeholder="Search sections, projects and links" autocomplete="off" spellcheck="false">
+    <kbd>Esc</kbd>
   </div>
-</div>
+  <ul class="cmdk-list" id="cmdkList" role="listbox" aria-label="Results"></ul>
+  <p class="cmdk-empty" id="cmdkEmpty" role="status" hidden>Nothing matches that. Try a project or section name.</p>
+</dialog>
 
 <main>
 
@@ -378,6 +376,6 @@
 <script defer src="js/terminal.js"></script>
 <script defer src="js/achievements.js"></script>
 <script defer src="js/contact.js"></script>
-<script defer src="js/script.js"></script>
+<script defer src="js/palette.js"></script>
 </body>
 </html>
