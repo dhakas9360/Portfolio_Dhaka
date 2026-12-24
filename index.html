@@ -21,6 +21,7 @@
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/hero.css">
 <link rel="stylesheet" href="css/projects.css">
+<link rel="stylesheet" href="css/experience.css">
 </head>
 <body>
 <a class="skip-link" href="#home">Skip to content</a>
@@ -234,28 +235,20 @@
 
   <section class="section" id="experience">
     <div class="section-inner">
-      <h2 class="reveal section-title">Where I&rsquo;ve worked.</h2>
-      <div class="timeline">
-        <div class="reveal timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-head">
-              <h3>Software Development Engineer</h3>
-              <span class="timeline-date">Jan 2026 – Present</span>
-            </div>
-            <p class="timeline-org">Aakash Technology Innovation Lab · Noida</p>
-            <div class="tags tags-sm">
-              <span>Java</span><span>Spring Boot</span><span>Spring Security</span>
-              <span>Kafka</span><span>MySQL</span><span>AWS S3</span><span>Redis</span><span>Docker</span>
-            </div>
-            <ul class="timeline-list">
-              <li>Spearheaded design and delivery of <strong>20 production REST APIs</strong> using a layered Controller–Service–Repository pattern with Spring Security, JWT-based auth, centralized exception handling, and Bean Validation — cutting API error rates by <strong>30%</strong> and mean-time-to-resolution by <strong>40%</strong> across 5 microservice modules.</li>
-              <li>Overhauled 15+ high-traffic MySQL queries through composite indexing, covering indexes, and execution-plan analysis; introduced JPA projections and batch-fetch strategies to eliminate N+1 patterns — <strong>30% latency reduction</strong> and 2x transaction throughput under peak load.</li>
-              <li>Architected backend infrastructure for the Supplementary ID process on the Phoenix platform, reducing end-to-end process complexity by <strong>40%</strong> and enabling secure, scalable student onboarding across multi-centre operations.</li>
-              <li>Designed and owned an end-to-end <strong>Pricing Engine</strong> backed by Redis caching and Spring Cache abstraction, optimizing critical query paths to <strong>sub-100ms P99 latency</strong> across thousands of course SKUs.</li>
-            </ul>
-          </div>
+      <h2 class="reveal section-title">Where I work</h2>
+      <div class="job">
+        <div class="reveal job-info">
+          <h3>Software Development Engineer</h3>
+          <p class="job-org">Aakash Technology Innovation Lab</p>
+          <p>Noida, January 2026 to present</p>
+          <div class="tags"><span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>Kafka</span><span>MySQL</span><span>Redis</span><span>AWS S3</span><span>Docker</span></div>
         </div>
+        <ul class="results">
+          <li class="reveal"><strong>&lt;100 ms</strong><div><b>Pricing engine</b><p>Designed and owned the engine that prices thousands of course SKUs. Redis and Spring Cache keep its P99 latency under 100 ms.</p></div></li>
+          <li class="reveal"><strong>20 APIs</strong><div><b>Production REST APIs</b><p>Delivered across 5 microservice modules with JWT auth, validation and central error handling. API error rates fell by 30%, and issues were resolved 40% faster.</p></div></li>
+          <li class="reveal"><strong>2×</strong><div><b>Database throughput at peak</b><p>Reworked more than 15 busy MySQL queries with better indexes and no N+1 patterns, which also cut latency by 30%.</p></div></li>
+          <li class="reveal"><strong>−40%</strong><div><b>Student onboarding steps</b><p>Built the backend for the Supplementary ID process on the Phoenix platform, making onboarding across centres simpler and more secure.</p></div></li>
+        </ul>
       </div>
     </div>
   </section>

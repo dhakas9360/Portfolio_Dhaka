@@ -314,63 +314,6 @@ button, input { font: inherit; color: inherit; }
 }
 .tags-sm span { font-size: 0.72rem; padding: 4px 10px; }
 
-/* ---------- Timeline ---------- */
-.timeline { position: relative; }
-
-.timeline-item {
-  display: grid;
-  grid-template-columns: 20px 1fr;
-  gap: 28px;
-}
-
-.timeline-dot {
-  width: 12px; height: 12px;
-  border-radius: 50%;
-  background: var(--gradient);
-  margin-top: 8px;
-  box-shadow: 0 0 0 4px rgba(110,231,199,0.12);
-}
-
-.timeline-content {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 30px 32px;
-}
-
-.timeline-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 4px;
-}
-.timeline-head h3 { font-family: var(--font-head); font-size: 1.25rem; }
-.timeline-date {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  color: var(--accent);
-}
-.timeline-org { color: var(--text-muted); margin-bottom: 16px; }
-
-.timeline-list { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
-.timeline-list li {
-  color: var(--text-muted);
-  font-size: 0.95rem;
-  padding-left: 20px;
-  position: relative;
-}
-.timeline-list li::before {
-  content: "";
-  position: absolute;
-  left: 0; top: 9px;
-  width: 6px; height: 6px;
-  background: var(--accent-2);
-  border-radius: 50%;
-}
-.timeline-list strong { color: var(--text); }
-
 /* ---------- Achievements ---------- */
 .stats-grid {
   display: grid;
