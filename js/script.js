@@ -126,11 +126,11 @@ const commands = [
   { label: 'Go to Contact', hint: 'Section', icon: navIcon, action: () => scrollToSection('#contact') },
   { label: 'Open AutoAdvisor AI on GitHub', hint: 'Project', icon: linkIcon, action: () => openLink('https://github.com/dhakas9360/autoadvisor-ai') },
   { label: 'Open RoadsideGarage (live)', hint: 'Project', icon: linkIcon, action: () => openLink('https://roadsidegarage.onrender.com') },
-  { label: 'Open Easy-Parking (live)', hint: 'Project', icon: linkIcon, action: () => openLink('https://eazyparking.tech') },
+  { label: 'Open Easy-Parking (live)', hint: 'Project', icon: linkIcon, action: () => openLink('https://eazyparking-v2.vercel.app/') },
   { label: 'Open GitHub profile', hint: 'Link', icon: linkIcon, action: () => openLink('https://github.com/dhakas9360') },
   { label: 'Open LinkedIn profile', hint: 'Link', icon: linkIcon, action: () => openLink('https://www.linkedin.com/in/ankit-dhaka-b0519a271/') },
   { label: 'Email Ankit', hint: 'dhakaankit357@gmail.com', icon: mailIcon, action: () => { window.location.href = 'mailto:dhakaankit357@gmail.com'; } },
-  { label: 'Download Resume', hint: 'PDF', icon: downloadIcon, action: () => { window.location.href = 'assets/Ankit_Dhaka_Resume.pdf'; } },
+  { label: 'Download Resume', hint: 'PDF', icon: downloadIcon, action: () => { window.location.href = 'assets/ANKIT_DHAKA__AI.pdf'; } },
 ];
 
 function scrollToSection(hash) {
