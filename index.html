@@ -23,6 +23,7 @@
 <link rel="stylesheet" href="css/projects.css">
 <link rel="stylesheet" href="css/experience.css">
 <link rel="stylesheet" href="css/skills.css">
+<link rel="stylesheet" href="css/about.css">
 </head>
 <body>
 <a class="skip-link" href="#home">Skip to content</a>
@@ -291,31 +292,26 @@
 
   <section class="section" id="about">
     <div class="section-inner">
-      <h2 class="reveal section-title">A bit about how I build.</h2>
+      <h2 class="reveal section-title">A bit about me</h2>
       <div class="about-grid">
-        <p class="reveal about-text">
-          I'm a <strong>Software Development Engineer at Aakash Technology Innovation Lab</strong>
-          and a B.Tech ECE graduate of <strong>IIIT Allahabad</strong> (CGPA 8.58). At Aakash I build
-          production microservices on Spring Boot for the Phoenix ERP platform. I care about
-          transaction-safe system design, low-latency data layers, and shipping things that
-          actually run in production — not just demos. Outside of backend engineering, I'm
-          exploring Generative AI: RAG pipelines, agentic workflows, and LLM-backed applications.
-        </p>
-        <div class="reveal about-facts">
-          <div class="fact">
-            <span class="fact-label">Education</span>
-            <span class="fact-value">B.Tech ECE, IIIT Allahabad</span>
-            <span class="fact-sub">Aug 2022 – May 2026 · CGPA 8.58</span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Currently</span>
-            <span class="fact-value">Backend Engineering &amp; AI Systems</span>
-            <span class="fact-sub">Spring Boot, Microservices, RAG</span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Based in</span>
-            <span class="fact-value">India</span>
-            <span class="fact-sub">Open to remote / onsite roles</span>
+        <div class="reveal about-text">
+          <p>I&rsquo;m a backend engineer at <strong>Aakash Technology Innovation Lab</strong>, where I build microservices for the Phoenix ERP platform. I care about transaction-safe design, fast data layers, and shipping things that hold up in production.</p>
+          <p>Outside work I explore generative AI: RAG pipelines, agentic workflows and apps built on LLMs.</p>
+          <dl class="about-facts">
+            <div><dt>Studied</dt><dd>B.Tech ECE, IIIT Allahabad</dd></div>
+            <div><dt>Based in</dt><dd>India</dd></div>
+            <div><dt>Open to</dt><dd>Remote and on-site roles</dd></div>
+          </dl>
+        </div>
+        <div class="reveal terminal">
+          <p class="terminal-title">Ask my terminal</p>
+          <div class="terminal-log" id="terminalLog" role="log" aria-label="Terminal output" tabindex="0"></div>
+          <form id="terminalForm">
+            <label for="terminalInput" aria-label="Command">&gt;</label>
+            <input id="terminalInput" type="text" placeholder="help" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+          </form>
+          <div class="terminal-hints">
+            <button type="button">help</button><button type="button">projects</button><button type="button">stack</button><button type="button">ratings</button><button type="button">contact</button>
           </div>
         </div>
       </div>
@@ -422,8 +418,10 @@
 </footer>
 
 <script defer src="js/main.js"></script>
+<script defer src="js/site-data.js"></script>
 <script defer src="js/hero.js"></script>
 <script defer src="js/projects.js"></script>
+<script defer src="js/terminal.js"></script>
 <script defer src="js/script.js"></script>
 </body>
 </html>
