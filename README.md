@@ -28,7 +28,7 @@ jwebserver -p 8000
 | Colours, buttons, menu, scroll reveal | `css/style.css`, `js/main.js` |
 | Hero and service network | `css/hero.css`, `js/hero.js` |
 | Experience | `css/experience.css` |
-| Projects and filter | `css/projects.css`, `js/projects.js` |
+| Projects, filter and demo video | `css/projects.css`, `js/projects.js`, `js/demo.js`, `assets/projects` |
 | Skills | `css/skills.css`, `assets/icons` |
 | About and terminal | `css/about.css`, `js/terminal.js` |
 | Ratings, education, GitHub snake | `css/achievements.css`, `js/achievements.js` |
