@@ -1,7 +1,7 @@
 // Links shared by the terminal and the command palette.
 window.SITE = {
   email: 'dhakaankit357@gmail.com',
-  resume: 'assets/ANKIT_DHAKA__AI.pdf',
+  resume: 'assets/Ankit_Dhaka_Resume.pdf',
   projects: [
     { id: 'roadsidegarage', name: 'RoadsideGarage', about: 'Garage booking with live job tracking', live: 'https://roadsidegarage.onrender.com', code: 'https://github.com/dhakas9360/Roadsidegarage' },
     { id: 'easyparking', name: 'Easy Parking', about: 'Parking reservations with analytics', live: 'https://eazyparking-v2.vercel.app/', code: 'https://github.com/dhakas9360/ParkHub' },
