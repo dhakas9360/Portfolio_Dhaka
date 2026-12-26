@@ -141,15 +141,16 @@
           <video class="project-shot" id="garageDemo" src="assets/projects/roadsidegarage-demo.mp4" poster="assets/projects/roadsidegarage.jpg" width="1280" height="800" controls muted loop playsinline preload="none" aria-label="RoadsideGarage demo, no sound: a customer books a garage, follows the technician on a map, and rates the finished job"></video>
           <div class="project-body">
             <h3>RoadsideGarage</h3>
-            <p>Describe a breakdown, book a nearby garage, and follow the job until it’s fixed. The live app is called Mechloo.</p>
+            <p>Pick the problem, book a nearby garage, and follow the job until it’s fixed. The live app is called Mechloo.</p>
             <div class="tags"><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>Spring Data JPA</span><span>PostgreSQL</span><span>JavaScript</span></div>
             <details>
               <summary>How it works</summary>
               <ul>
                 <li>Every REST endpoint is secured by role with Spring Security and JWT</li>
-                <li>A capacity-aware engine assigns each booking to an available employee</li>
+                <li>A capacity-aware engine assigns each booking to an available technician</li>
                 <li>Garages are found by distance with the Haversine formula</li>
-                <li>Controllers, services and repositories are layered, with validated DTOs</li>
+                <li>Database row locks stop two requests from taking the same slot, tested with parallel bookings on PostgreSQL</li>
+                <li>Rate limits slow down password guessing and repeated bookings</li>
               </ul>
             </details>
             <div class="project-links">
