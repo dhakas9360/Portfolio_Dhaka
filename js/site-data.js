@@ -6,6 +6,7 @@ window.SITE = {
     { id: 'roadsidegarage', name: 'RoadsideGarage', about: 'Garage booking with live job tracking', live: 'https://roadsidegarage.onrender.com', code: 'https://github.com/dhakas9360/Roadsidegarage' },
     { id: 'easyparking', name: 'Easy Parking', about: 'Parking reservations with analytics', live: 'https://eazyparking-v2.vercel.app/', code: 'https://github.com/dhakas9360/ParkHub' },
     { id: 'pulsewatch', name: 'PulseWatch', about: 'API monitoring with email alerts', live: 'https://pulsewatch-0j7k.onrender.com', code: 'https://github.com/dhakas9360/API_testor' },
+    { id: 'farmerbook', name: 'Farmer Book', about: 'Farm records and profit, in Hindi and English', live: 'https://farmer-book.onrender.com', code: 'https://github.com/dhakas9360/Farmer_Book' },
     { id: 'autoadvisor', name: 'AutoAdvisor AI', about: 'GPT answers backed by retrieval', code: 'https://github.com/dhakas9360/autoadvisor-ai' },
     { id: 'medirag', name: 'MediRAG', about: 'Search over 47,000+ healthcare documents', code: 'https://github.com/dhakas9360/MediRAG' },
     { id: 'garage.ai', name: 'garage.ai', about: 'Vehicle diagnosis with models trained from scratch', code: 'https://github.com/dhakas9360/garage.ai' },

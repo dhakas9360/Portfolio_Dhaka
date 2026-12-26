@@ -12,6 +12,7 @@
 .tone-pink { --tone: var(--accent-3); }
 .tone-orange { --tone: var(--orange); }
 .tone-blue { --tone: #7aa2f7; }
+.tone-yellow { --tone: #e0af68; }
 
 .project-shot { display: block; aspect-ratio: 16 / 10; background: #0b0b12; border-bottom: 2px solid var(--tone); overflow: hidden; }
 .project-shot img, .project-shot svg { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.4s ease-out; }
